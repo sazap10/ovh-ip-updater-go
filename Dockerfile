@@ -42,7 +42,7 @@ RUN go mod download
 # FINAL IMAGE
 ################################################################################
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 ENV BUILD_DIR=/build
 
