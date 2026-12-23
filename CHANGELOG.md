@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.8](https://github.com/sazap10/ovh-ip-updater-go/compare/v1.4.7...v1.4.8) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/cenkalti/backoff/v7 to v7.1.0 ([#189](https://github.com/sazap10/ovh-ip-updater-go/issues/189)) ([a603413](https://github.com/sazap10/ovh-ip-updater-go/commit/a6034137459df2013bbfcd705742b8207f01e32d))
+
 ## [1.4.7](https://github.com/sazap10/ovh-ip-updater-go/compare/v1.4.6...v1.4.7) (2026-12-05)
 
 
